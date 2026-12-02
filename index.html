@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Demo Website | Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar">
+      <a class="logo" href="index.html">Demo<span>Site</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a class="active" href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">WELCOME TO OUR WEBSITE</p>
+        <h1>A simple website<br>made with <span>HTML, CSS & JavaScript</span></h1>
+        <p class="hero-text">A clean, responsive two-page website that you can run directly in Visual Studio Code.</p>
+        <a class="button" href="about.html">Explore More</a>
+      </div>
+      <div class="hero-card">
+        <div class="code-icon">&lt;/&gt;</div>
+        <h2>Build. Learn. Create.</h2>
+        <p>Start with the basics and customise this demo to make it your own.</p>
+      </div>
+    </section>
+
+    <section class="features">
+      <p class="eyebrow">WHAT YOU'LL FIND</p>
+      <h2>Everything starts with a simple idea</h2>
+      <div class="feature-grid">
+        <article class="feature-card">
+          <div class="feature-icon">✦</div>
+          <h3>Simple Design</h3>
+          <p>A neat layout with readable text, clear navigation and a modern colour palette.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon">⌘</div>
+          <h3>Responsive Layout</h3>
+          <p>The pages adjust to different screen sizes, including mobile phones and laptops.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon">⚡</div>
+          <h3>Interactive</h3>
+          <p>JavaScript adds a working mobile menu and a small welcome interaction.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> DemoSite. Made for learning.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

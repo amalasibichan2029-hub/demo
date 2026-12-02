@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Demo Website | About</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar">
+      <a class="logo" href="index.html">Demo<span>Site</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a class="active" href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-heading">
+      <p class="eyebrow">GET TO KNOW US</p>
+      <h1>About this <span>demo</span></h1>
+      <p>This second page shows how to connect multiple HTML pages using the same stylesheet and JavaScript file.</p>
+    </section>
+
+    <section class="about-layout">
+      <div class="about-panel">
+        <div class="large-symbol">✧</div>
+        <h2>Small steps lead to great projects.</h2>
+        <p>This is a beginner-friendly static website. It does not need a database or a backend server. The browser displays the pages using HTML, styles them using CSS and runs interactions using JavaScript.</p>
+      </div>
+      <div class="about-details">
+        <h2>Technologies used</h2>
+        <div class="tech-row"><span class="tech-tag html">HTML</span><div><h3>Structure</h3><p>Creates the content and layout of each page.</p></div></div>
+        <div class="tech-row"><span class="tech-tag css">CSS</span><div><h3>Design</h3><p>Controls colours, spacing, typography and responsiveness.</p></div></div>
+        <div class="tech-row"><span class="tech-tag js">JS</span><div><h3>Interaction</h3><p>Controls the mobile navigation and welcome message.</p></div></div>
+        <a class="button secondary-button" href="index.html">Back to Home</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> DemoSite. Made for learning.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
